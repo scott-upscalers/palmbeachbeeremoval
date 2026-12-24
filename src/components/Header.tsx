@@ -93,7 +93,7 @@ export function Header({ services, areas }: Props) {
   return (
     <header className="site-header">
       <nav className="nav-inner" ref={navRef} aria-label="Main">
-        <Brand />
+        <Brand eager />
         <ul className={`menu ${mobileOpen ? "show" : ""}`} id="main-menu">
           {dropdown("services", "Services", services, { name: "All 11 services", href: PATHS.services })}
           {dropdown("areas", "Service Areas", areas, { name: `All ${areas.length} areas`, href: PATHS.areas }, true)}

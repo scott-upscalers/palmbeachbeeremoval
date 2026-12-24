@@ -22,6 +22,8 @@ export const BUSINESS = {
     state: "FL",
     zip: "33435",
   },
+  /** Badge logo, served from public/. */
+  logo: "/B-badge.png",
   county: "Palm Beach County",
   hoursLabel: "Open 24 hours, 7 days a week, 365 days a year",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.palmbeachbeeremoval.com",

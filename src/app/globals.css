@@ -165,16 +165,10 @@
     white-space: nowrap;
     line-height: 1.25;
   }
-  .brand .bee {
-    flex: 0 0 40px;
-    width: 40px;
-    height: 40px;
-    background: var(--color-honey);
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    font-size: 1.3rem;
-    box-shadow: 0 4px 12px rgba(242, 169, 0, 0.45);
+  .brand-logo {
+    flex: none;
+    width: 62px;
+    height: 62px;
   }
   .brand small {
     display: block;
@@ -859,11 +853,9 @@
     gap: 16px;
     flex-wrap: wrap;
   }
-  .foot-brand .bee {
-    flex: 0 0 36px;
-    width: 36px;
-    height: 36px;
-    font-size: 1.1rem;
+  .foot-brand .brand-logo {
+    width: 96px;
+    height: 96px;
   }
 
   /* Sticky mobile call bar */
@@ -1215,11 +1207,9 @@
       gap: 9px;
       white-space: normal;
     }
-    .brand .bee {
-      flex: 0 0 32px;
-      width: 32px;
-      height: 32px;
-      font-size: 1rem;
+    .site-header .brand-logo {
+      width: 50px;
+      height: 50px;
     }
     .nav-cta .btn-call {
       padding: 9px 12px;
@@ -1268,6 +1258,26 @@
   }
   .site-footer .brand {
     color: #fff;
+  }
+  /* Smallest phones: leave room for the name beside the Call button. */
+  @media (max-width: 359px) {
+    .site-header .brand {
+      gap: 7px;
+    }
+    .site-header .brand-logo {
+      width: 36px;
+      height: 36px;
+    }
+  }
+  /* Narrow desktops: tighten the header so the logo, 7 menu items and Call button fit on one row. */
+  @media (min-width: 1201px) and (max-width: 1279px) {
+    .site-header .brand-logo {
+      width: 52px;
+      height: 52px;
+    }
+    .menu {
+      gap: 17px;
+    }
   }
   @media (max-width: 1200px) {
     .menu.show .menu-panel.cols {

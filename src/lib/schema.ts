@@ -33,6 +33,7 @@ export function localBusiness(): Json {
     url: abs("/"),
     telephone: BUSINESS.phoneE164,
     address,
+    logo: abs(BUSINESS.logo),
     image: abs("/opengraph-image"),
     founder: { "@id": PERSON_ID },
     openingHoursSpecification: {

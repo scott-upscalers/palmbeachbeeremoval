@@ -118,7 +118,7 @@ Sources the client sent (verbatim list):
 - Reviews: _not provided_.
 
 ## Brand assets
-- Logo: _not provided_
+- Logo: palm badge, `public/B-badge.png` (added 2026-12-24)
 - Images: _not provided_
 
 ## Owner instructions (binding)
@@ -141,7 +141,6 @@ Sources the client sent (verbatim list):
 
 ## Open questions
 - **Images**: does the client have job photos (removals, hives, swarms, Iam at work)? The competitor uses real job photos.
-- **Logo**: none provided.
 - **GMB link**: needed for the linked business name and schema.
 - **Email**: needed for the quote form (and the contact page).
 - **Pricing page**: the competitor has a "bee removal cost" page. Does the client have prices or ranges, or factors only?
@@ -160,4 +159,4 @@ Sources the client sent (verbatim list):
 - In the Media lists only the 7 verified items. Add Delray Beach Magazine (Dec 2026), City & Shore (Feb 2024) and Sun Sentinel once working links arrive (`src/content/media.ts`).
 - Not claimed anywhere (not provided): licensed/insured, response-time guarantees, ratings, removal counts (except the CRA 2023 figures, quoted as that article's), free quotes.
 - Images: 20 Unsplash placeholders (`src/content/images.ts`); replace with client job photos.
-- Brand mark: honey circle + 🐝 (no logo yet).
+- Brand mark: palm badge logo (`BUSINESS.logo`) in the header, footer, share image and schema; the favicon is the centre of the badge.
