@@ -8,6 +8,7 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { LinkedText } from "@/components/LinkedText";
 import { PageHero } from "@/components/PageHero";
+import { PhotoGrid } from "@/components/PhotoGrid";
 import { ServiceCard } from "@/components/ServiceCard";
 import { Sidebar } from "@/components/Sidebar";
 import { AREAS, getArea } from "@/content/areas";
@@ -36,6 +37,9 @@ export default async function AreaPage({ params }: PageProps<"/service-areas/[sl
   if (!a) notFound();
   const path = PATHS.area(a.slug);
   const services = a.services.map(getService).filter((s): s is Service => Boolean(s));
+  // One photo from each of this area's two lead services, rotated so neighboring areas differ.
+  const turn = AREAS.indexOf(a);
+  const photos = services.slice(0, 2).map((s) => s.photos[turn % s.photos.length]);
   const nearby = a.nearby.map(getArea).filter((n) => n !== undefined);
 
   return (
@@ -72,6 +76,8 @@ export default async function AreaPage({ params }: PageProps<"/service-areas/[sl
             <p style={{ marginTop: 18 }}>
               <Link href={PATHS.services}>See all our bee removal services</Link>.
             </p>
+            <PhotoGrid photos={photos} />
+            <p className="small">Photos from our own removal jobs.</p>
 
             <h2>Why {a.name} Calls Us</h2>
             <p>

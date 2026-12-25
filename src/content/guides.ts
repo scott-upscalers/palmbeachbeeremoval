@@ -27,7 +27,7 @@ export const GUIDES: Guide[] = [
     card: "The first ten minutes matter. What to do, what never to do, and when to call for emergency help.",
     metaDescription:
       "Found bees at your Palm Beach County home or business? What to do first, what never to do, and when it's an emergency.",
-    image: IMAGES.beesSwirl,
+    image: IMAGES.holeInWall,
     intro:
       "Bees around your home are usually a calm, solvable problem. What you do in the first few minutes decides whether it stays that way. Here is the order we recommend.",
     sections: [
@@ -77,7 +77,7 @@ export const GUIDES: Guide[] = [
     card: "A cluster on a branch and bees going in and out of a wall are very different jobs. Here's how to tell.",
     metaDescription:
       "Is it a bee swarm or an established hive? How to tell the difference, why it matters and what each costs to fix in Palm Beach County.",
-    image: IMAGES.swarmBranch,
+    image: IMAGES.clusterOnStucco,
     intro:
       "The first question we ask on every call is whether you're looking at a swarm or a hive. The answer changes how urgent the job is, how long it takes and what it costs.",
     sections: [
@@ -122,7 +122,7 @@ export const GUIDES: Guide[] = [
     card: "Africanized honey bees live in Florida. They look the same as gentle bees. How to stay safe around any colony.",
     metaDescription:
       "Africanized honey bees in Palm Beach County: how they differ, why you can't tell by looking, and how to stay safe around any bee colony.",
-    image: IMAGES.beeMass,
+    image: IMAGES.boxLidComb,
     intro:
       "Africanized honey bees are established in Florida, including South Florida. They are the same species as European honey bees, but they defend their nest far more strongly. Here's what that means for you.",
     sections: [

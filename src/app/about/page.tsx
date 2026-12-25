@@ -42,6 +42,8 @@ export default function AboutPage() {
               to homes, businesses and communities in all 39 cities and towns of {BUSINESS.county}.
             </p>
 
+            <PhotoGrid photos={[IMAGES.utilityBoxLid, IMAGES.beekeeperInLift]} />
+
             <h2>What We Believe</h2>
             <ul className="checks" style={{ margin: "0 0 18px" }}>
               <li>Honey bees are pollinators worth saving, so colonies are removed alive and relocated</li>
@@ -64,12 +66,7 @@ export default function AboutPage() {
               <Link href={PATHS.media}>See all media coverage and appearances</Link>.
             </p>
 
-            <PhotoGrid
-              items={[
-                { photo: IMAGES.beekeeperTending, caption: "Relocated colonies are kept in managed hives." },
-                { photo: IMAGES.combPiece, caption: `${BUSINESS.parentBrand} is also known for local honey.` },
-              ]}
-            />
+            <PhotoGrid photos={[IMAGES.marketStall, IMAGES.hiveBoxes]} />
 
             <h2>Based in Boynton Beach, Serving the Whole County</h2>
             <p>

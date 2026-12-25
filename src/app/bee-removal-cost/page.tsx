@@ -4,8 +4,10 @@ import { CtaBand } from "@/components/CtaBand";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
+import { PhotoGrid } from "@/components/PhotoGrid";
 import { Sidebar } from "@/components/Sidebar";
 import { BUSINESS } from "@/content/business";
+import { IMAGES } from "@/content/images";
 import { PRICE_INTRO } from "@/content/services";
 import { PATHS } from "@/lib/paths";
 import { breadcrumbs, faqPage } from "@/lib/schema";
@@ -87,6 +89,8 @@ export default function CostPage() {
                 <p>{f.d}</p>
               </div>
             ))}
+
+            <PhotoGrid photos={[IMAGES.highEave, IMAGES.combFromRoof]} />
 
             <h2>Why Live Removal Pays Off</h2>
             <p>

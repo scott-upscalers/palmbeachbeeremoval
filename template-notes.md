@@ -33,5 +33,5 @@ Index pages: card grid / comparison table + prose. Cost page: table + factors + 
 - Navbar adds Services / Service Areas dropdowns and "In the Media"; header container 1280px and no
   ghost "Free Quote" button so 7 items fit (quote stays in hero, CTA band, mobile bar).
 - No licence/insurance, response-guarantee, star-rating or job-count claims (client hasn't given them).
-- "Our Work" uses stock photos with descriptive captions until client job photos arrive.
+- "Our Work" shows 6 client job photos (template: 3); city pages and the cost page also carry 2 job photos each.
 - Extra page: In the Media (client request).

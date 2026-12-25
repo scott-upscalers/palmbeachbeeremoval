@@ -915,6 +915,10 @@
     gap: 44px;
     align-items: start;
   }
+  /* Let columns shrink, so wide tables scroll inside .table-wrap instead of stretching the page. */
+  .split > * {
+    min-width: 0;
+  }
   .sidebar {
     position: sticky;
     top: 90px;
@@ -1008,6 +1012,7 @@
     aspect-ratio: 4 / 3;
   }
   .photo figcaption {
+    flex: 1;
     font-size: 0.83rem;
     color: var(--color-gray);
     padding: 9px 12px;

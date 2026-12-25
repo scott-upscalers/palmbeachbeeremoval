@@ -27,8 +27,8 @@ export interface Service {
   priceFactors: string[];
   /** "After the bees are gone" paragraph. */
   after: string;
-  photos: [Photo, Photo];
-  photoCaptions: [string, string];
+  /** Job photos for this service, shown in a grid (use 2, 4 or 6). */
+  photos: Photo[];
   faqs: Faq[];
 }
 
@@ -67,11 +67,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "Once the colony is out, the scent of the old nest stays behind. That is why we scrape out the wax, clean the cavity and close the entry rather than just pulling the bees. If the opening needs patching, stucco or paint, we arrange it as part of the job, so you are not left with a hole in the wall.",
-    photos: [IMAGES.frameOfBees, IMAGES.beekeeperTending],
-    photoCaptions: [
-      "Brood comb is kept with the colony so it can recover after the move.",
-      "Relocated colonies are settled into managed hive boxes.",
-    ],
+    photos: [IMAGES.colonyOnBoard, IMAGES.openedCeiling, IMAGES.openedEave, IMAGES.beesBehindMesh],
     faqs: [
       {
         q: "Is live bee removal more expensive than spraying?",
@@ -123,11 +119,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "Rescue does not end when the box is closed. The place the bees lived in still smells like a home to the next swarm, so we clean and seal the spot and suggest simple changes, such as screening vents or capping hollow posts, to keep it bee-free.",
-    photos: [IMAGES.beekeeperBoxes, IMAGES.hiveInField],
-    photoCaptions: [
-      "Rescued colonies go into hive boxes where a beekeeper can care for them.",
-      "Managed hives give relocated colonies a safe place to rebuild.",
-    ],
+    photos: [IMAGES.hiveBoxes, IMAGES.queenClip],
     faqs: [
       {
         q: "What happens to the bees after you take them?",
@@ -175,11 +167,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "An emergency visit makes the area safe first. If the bees have a nest inside a structure, we come back or carry on to remove the colony and comb properly, so you are not facing the same call in a month.",
-    photos: [IMAGES.beesSwirl, IMAGES.hiveEntrance],
-    photoCaptions: [
-      "Heavy traffic at an entry point means a large, established colony.",
-      "Bees going in and out of a gap are a sign the nest is behind it.",
-    ],
+    photos: [IMAGES.colonyByHouse, IMAGES.beesIntoGap],
     faqs: [
       {
         q: "Should I spray the bees myself while I wait?",
@@ -227,11 +215,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "With the hive out, what is left is a clean, empty cavity and a sealed entry. If the hive damaged insulation, drywall or a ceiling, we tell you what we saw and arrange the repair.",
-    photos: [IMAGES.honeycomb, IMAGES.beesOnComb],
-    photoCaptions: [
-      "Honeycomb left in a wall softens in the heat and leaks.",
-      "An established hive holds brood, honey and pollen in its comb.",
-    ],
+    photos: [IMAGES.utilityBoxLid, IMAGES.hiveInStucco, IMAGES.boxLidComb, IMAGES.propaneLid],
     faqs: [
       {
         q: "Why can't you leave the comb in the wall?",
@@ -279,11 +263,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "Once the cluster is gone, a few scouts may hang around for a day. If we see them checking gaps in your soffit or walls, we point those gaps out so you can seal them before the next swarm season.",
-    photos: [IMAGES.swarmBranch, IMAGES.beesFlying],
-    photoCaptions: [
-      "A swarm resting on a branch while scouts look for a new home.",
-      "Swarms are usually calm because they have no hive to defend.",
-    ],
+    photos: [IMAGES.swarmInTree, IMAGES.clusterOnStucco, IMAGES.clusterOnPost, IMAGES.nestBox],
     faqs: [
       {
         q: "Will a swarm leave on its own?",
@@ -331,11 +311,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "A wall removal leaves an opening that needs closing. We can arrange the drywall, stucco and paint so you have one company from the first call to the finished wall.",
-    photos: [IMAGES.beeMass, IMAGES.darkComb],
-    photoCaptions: [
-      "A colony inside a wall cavity can cover several feet of comb.",
-      "Comb behind a wall is full of brood, honey and pollen.",
-    ],
+    photos: [IMAGES.openedWall, IMAGES.holeInWall, IMAGES.thermalCamera, IMAGES.beesOnWall],
     faqs: [
       {
         q: "Can I just seal the hole the bees use?",
@@ -383,10 +359,13 @@ export const SERVICES: Service[] = [
     ],
     after:
       "Roof colonies often use a gap that has been there for years. Once the colony is out, we close that gap with screen or sealant, and if a tile or panel was cracked to begin with, we tell you before we re-set it.",
-    photos: [IMAGES.hiveEntrance, IMAGES.beesOnComb],
-    photoCaptions: [
-      "Bees working an entry gap along a roof line or soffit.",
-      "Comb in a roof space sits close to the warm roof deck.",
+    photos: [
+      IMAGES.combUnderEave,
+      IMAGES.openedSoffit,
+      IMAGES.soffitComb,
+      IMAGES.brickEave,
+      IMAGES.combFromRoof,
+      IMAGES.stuccoSoffit,
     ],
     faqs: [
       {
@@ -435,11 +414,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "A tree hollow that held bees once will attract them again. We screen or close the opening where it won't harm the tree and tell you what to keep an eye on.",
-    photos: [IMAGES.swarmBranch, IMAGES.beeOnFlower],
-    photoCaptions: [
-      "A swarm hanging from a branch, resting before it moves on.",
-      "Trees and flowering yards keep colonies close to food.",
-    ],
+    photos: [IMAGES.hiveInTree, IMAGES.beekeeperInLift, IMAGES.hiveInOak, IMAGES.palmCrown],
     faqs: [
       {
         q: "Do you cut the tree down?",
@@ -487,11 +462,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "A finished honeycomb job leaves the wall or ceiling closed, clean and painted, with the original bee entry sealed. If anything else needs attention, such as a ceiling stain spreading or insulation that needs replacing, we tell you before we close up.",
-    photos: [IMAGES.combPiece, IMAGES.honeycomb],
-    photoCaptions: [
-      "Honey from old comb softens in summer heat and seeps into walls.",
-      "Leftover comb keeps the smell of a hive that swarms look for.",
-    ],
+    photos: [IMAGES.combFromRoof, IMAGES.newWood, IMAGES.membrane, IMAGES.tilesBack],
     faqs: [
       {
         q: "The bees were sprayed months ago. Why is honey leaking now?",
@@ -539,11 +510,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "Many communities have the same building details repeated across every unit, so a gap that let bees into one building is often found on others. We point out matching weak spots so they can be sealed before the next swarm season.",
-    photos: [IMAGES.beekeeperHives, IMAGES.beekeeperFrame],
-    photoCaptions: [
-      "Protective gear and careful handling around busy properties.",
-      "Each colony is inspected before it is moved.",
-    ],
+    photos: [IMAGES.townhouseRoof, IMAGES.restaurantSign, IMAGES.palmCrown, IMAGES.highEave],
     faqs: [
       {
         q: "Can you work before we open?",
@@ -591,11 +558,7 @@ export const SERVICES: Service[] = [
     ],
     after:
       "Prevention is the cheapest bee removal there is. A sealed, screened home is far less likely to see a colony move in, and if one is already inside, we remove it before we seal.",
-    photos: [IMAGES.waxComb, IMAGES.woodenHive],
-    photoCaptions: [
-      "Wax and comb scent is what draws scout bees back to an old nest site.",
-      "Bees belong in a managed hive, not in your walls.",
-    ],
+    photos: [IMAGES.wallVent, IMAGES.roofEdgeGap, IMAGES.tileGap, IMAGES.sealedOpening],
     faqs: [
       {
         q: "Can you bee-proof while bees are still inside?",

@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# client photo originals: 278 MB, some with GPS (web versions are in public/images/<service>/)
+/public/images/Palm Beach Bee Removal (Project 1)/

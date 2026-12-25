@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { BusinessName } from "@/components/BusinessName";
 import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
 import { BUSINESS } from "@/content/business";
+import { IMAGES } from "@/content/images";
 import { MEDIA, MEDIA_KINDS, type MediaKind } from "@/content/media";
 import { PATHS } from "@/lib/paths";
 import { breadcrumbs, person } from "@/lib/schema";
@@ -93,6 +95,18 @@ export default function MediaPage() {
             {BUSINESS.parentFounded}. <BusinessName /> is the bee removal service, built on the same live-removal
             approach and now available 24/7 across {BUSINESS.county}.
           </p>
+          <figure className="photo" style={{ maxWidth: 560, margin: "26px auto 0" }}>
+            <div className="frame">
+              <Image
+                src={IMAGES.marketStall.src}
+                alt={IMAGES.marketStall.alt}
+                fill
+                sizes="(max-width: 600px) 100vw, 560px"
+                className="object-cover"
+              />
+            </div>
+            <figcaption>{IMAGES.marketStall.caption}</figcaption>
+          </figure>
           <p style={{ marginTop: 18 }}>
             <Link className="btn btn-ghost" href={PATHS.about}>
               About {BUSINESS.owner}

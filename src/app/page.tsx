@@ -11,7 +11,7 @@ import { ServiceCard } from "@/components/ServiceCard";
 import { AREAS, AREAS_AZ, FEATURED_AREAS } from "@/content/areas";
 import { BUSINESS, telHref } from "@/content/business";
 import { FAQS } from "@/content/faqs";
-import { IMAGES } from "@/content/images";
+import { HERO_BG, IMAGES } from "@/content/images";
 import { FEATURED_OUTLETS } from "@/content/media";
 import { HOME_SERVICES, SERVICES } from "@/content/services";
 import { PATHS } from "@/lib/paths";
@@ -29,6 +29,15 @@ const STEPS = [
   { title: "Clean and seal", text: "The cavity is cleaned and the entry sealed so a new swarm isn't drawn back." },
 ];
 
+const WORK = [
+  IMAGES.utilityBoxLid,
+  IMAGES.combUnderEave,
+  IMAGES.openedWall,
+  IMAGES.beekeeperInLift,
+  IMAGES.combFromRoof,
+  IMAGES.hiveInTree,
+];
+
 const STATS = [
   { n: "24/7", l: "Answered day and night" },
   { n: "365", l: "Days a year, holidays too" },
@@ -43,7 +52,7 @@ export default function Home() {
 
       {/* Hero */}
       <section className="hero">
-        <Image src={IMAGES.heroBg.src} alt="" fill priority sizes="100vw" className="hero-bg" />
+        <Image src={HERO_BG} alt="" fill priority sizes="100vw" className="hero-bg" />
         <div className="wrap">
         <div className="hero-grid">
           <div>
@@ -127,23 +136,17 @@ export default function Home() {
         </div>
       </section>
 
-      {/* What we deal with (stock photos until client job photos arrive) */}
+      {/* Our work */}
       <section className="bg-cream">
         <div className="wrap">
           <div style={{ textAlign: "center", marginBottom: 10 }}>
-            <span className="eyebrow">Honey bees up close</span>
-            <h2>What We Deal With Every Day</h2>
+            <span className="eyebrow">Our work</span>
+            <h2>From Our Own Live Removals</h2>
             <p className="sub center">
-              Swarms, established colonies and the comb they leave behind. Each needs a different approach.
+              Colonies we found in walls, roofs, trees and utility boxes, and the comb that came out with them.
             </p>
           </div>
-          <PhotoGrid
-            items={[
-              { photo: IMAGES.swarmBranch, caption: "A swarm resting on a branch while scouts look for a home." },
-              { photo: IMAGES.beesOnComb, caption: "An established colony: brood, honey and pollen in the comb." },
-              { photo: IMAGES.beekeeperFrame, caption: "Brood comb is kept with the colony when it is relocated." },
-            ]}
-          />
+          <PhotoGrid photos={WORK} />
         </div>
       </section>
 

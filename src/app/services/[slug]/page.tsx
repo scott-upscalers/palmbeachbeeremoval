@@ -62,9 +62,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
                 <li key={i}>{i}</li>
               ))}
             </ul>
-            <PhotoGrid
-              items={s.photos.map((photo, i) => ({ photo, caption: s.photoCaptions[i] }))}
-            />
+            <PhotoGrid photos={s.photos} />
 
             <h2>How We Do It</h2>
             <ol className="steps-list">

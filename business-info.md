@@ -119,7 +119,7 @@ Sources the client sent (verbatim list):
 
 ## Brand assets
 - Logo: palm badge, `public/B-badge.png` (added 2026-12-24)
-- Images: _not provided_
+- Images: 40 photos + 14 videos from the client (2026-12-25), originals in `public/images/Palm Beach Bee Removal (Project 1)/` (git-ignored: 278 MB, some with GPS). Web versions sorted by service in `public/images/<service-slug>/`. Everything in that folder belongs to the client (confirmed 2026-12-25). `Irvine-Bee-Remova-The-Bee-Man-300x225.jpg` is only 300 px wide: replace if a larger original turns up.
 
 ## Owner instructions (binding)
 - "Small Small Details"
@@ -135,12 +135,11 @@ Sources the client sent (verbatim list):
 
 ## Decisions (Gate 1, 2026-12-23)
 - Colors: same as the competitor template, exact.
-- Images: relevant stock photos (Unsplash) now; swap in the client's job photos when they arrive.
+- Images: client job photos only (Unsplash placeholders replaced 2026-12-25).
 - City pages: all 39 Palm Beach County municipalities, each with its own content (Boynton Beach as the primary location).
 - GMB + email: not available yet. Build without; the business name links to the Contact page until the GMB URL arrives, and the quote form shows a "please call" fallback until the email is set.
 
 ## Open questions
-- **Images**: does the client have job photos (removals, hives, swarms, Iam at work)? The competitor uses real job photos.
 - **GMB link**: needed for the linked business name and schema.
 - **Email**: needed for the quote form (and the contact page).
 - **Pricing page**: the competitor has a "bee removal cost" page. Does the client have prices or ranges, or factors only?
@@ -158,5 +157,5 @@ Sources the client sent (verbatim list):
 - Template's Reviews page not built: no real reviews yet (never invent them).
 - In the Media lists only the 7 verified items. Add Delray Beach Magazine (Dec 2026), City & Shore (Feb 2024) and Sun Sentinel once working links arrive (`src/content/media.ts`).
 - Not claimed anywhere (not provided): licensed/insured, response-time guarantees, ratings, removal counts (except the CRA 2023 figures, quoted as that article's), free quotes.
-- Images: 20 Unsplash placeholders (`src/content/images.ts`); replace with client job photos.
+- Images: 41 client photos and video stills in `src/content/images.ts`, plus the home hero background. No stock photos left.
 - Brand mark: palm badge logo (`BUSINESS.logo`) in the header, footer, share image and schema; the favicon is the centre of the badge.
